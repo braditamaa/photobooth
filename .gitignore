@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+output/raw/*
+output/final/*
+database/*.sqlite
+!output/raw/.gitkeep
+!output/final/.gitkeep
+!database/.gitkeep
+.env
+.DS_Store
+Thumbs.db
+*.log
